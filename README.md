@@ -13,7 +13,7 @@ Add your Render URL here after deployment.
 
 Example:
 
-`https://your-project.onrender.com`
+`https://supabase-auth-4yld.onrender.com`
 
 ---
 
